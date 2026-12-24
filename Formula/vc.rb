@@ -1,25 +1,25 @@
 class Vc < Formula
   desc "Functional, contract and load tests of HTTP APIs, written as plain YAML."
   homepage "https://v007m.github.io/vc-rs/"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.2.0/vc-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "80cc06d153e9baf0390792a11a10fa3480bae4ef1192b4045da87de2b40248ae"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.3.0/vc-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "ab0042230062ef9936a715903b228331d97b3de83d6d9f35d97f2c8153caa6d2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.2.0/vc-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "91362f0b0f620081943bf07cf63dff5d5082700afe6e7acafd166d0a7d39edcc"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.3.0/vc-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "9c2b6b689aec089f22d17b04bee55e4db43dc738afa3866d4b3c1c32c31d2f47"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.2.0/vc-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "35a585363278a2b0dcb2eea4b7ce25614f250abc82ae89b514a01221208eb88a"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.3.0/vc-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0c5e902380b04097429d83694fa764b9dd221e6f6a9b4714ff25f8ac7a54664f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.2.0/vc-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "132695cdad63a37dff07f8b544340e69eda0c7d5af04312b7efec82673ac8e33"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.3.0/vc-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8c9318750132dfdfe5cf34fc392d15d8e2d9e03a77cb17c6b9504d402d2f8922"
     end
   end
   license "Apache-2.0"
