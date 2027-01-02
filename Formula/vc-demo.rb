@@ -1,25 +1,25 @@
 class VcDemo < Formula
   desc "The small demo service `vc demo` starts for the `vc init` sample."
   homepage "https://v007m.github.io/vc-rs/"
-  version "0.4.1"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.4.1/vc-demo-aarch64-apple-darwin.tar.xz"
-      sha256 "1f7b17e570927dab03cbd6d36dac2e879682912a9af6ab799c45ad7bb99d10fa"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.5.0/vc-demo-aarch64-apple-darwin.tar.xz"
+      sha256 "102ad4b58d1e7b4501157f8c4ff17cd31f7d3d2aafa29830063c41a619925a25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.4.1/vc-demo-x86_64-apple-darwin.tar.xz"
-      sha256 "6bdf5b5e08163b42f21f37db8e172fe587152fbb0bd90ce78a2df5c20df93a9f"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.5.0/vc-demo-x86_64-apple-darwin.tar.xz"
+      sha256 "b5dd0920d1facd978b0dacf00f36a949a8a6b8929cfe0cefad4f802f2a4e50e4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.4.1/vc-demo-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ad4aa26cca8ac2d9cc87d48ae2316f25acf8efc9d2ae61c40d011ae5cecadb3b"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.5.0/vc-demo-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "22f64d0e32127bdde2e9aa85aeb995bc6511c7e39c383d21f9b82f8775caa916"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/v007m/vc-rs/releases/download/v0.4.1/vc-demo-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6ab05f472abdcd4f9b11f492b2771e7fd8ddc3d8871c1e2eb34d82376f0421c3"
+      url "https://github.com/v007m/vc-rs/releases/download/v0.5.0/vc-demo-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "37853faa6f9144e21bee9e96869ed3230a6a424b5470731bb736ec2b170134ea"
     end
   end
   license "Apache-2.0"
